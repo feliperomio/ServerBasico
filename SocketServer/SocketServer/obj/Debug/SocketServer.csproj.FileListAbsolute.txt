@@ -1,0 +1,7 @@
+C:\Users\felip\OneDrive\Desktop\SocketServer\SocketServer\bin\Debug\SocketServer.exe.config
+C:\Users\felip\OneDrive\Desktop\SocketServer\SocketServer\bin\Debug\SocketServer.exe
+C:\Users\felip\OneDrive\Desktop\SocketServer\SocketServer\bin\Debug\SocketServer.pdb
+C:\Users\felip\OneDrive\Desktop\SocketServer\SocketServer\obj\Debug\SocketServer.csproj.AssemblyReference.cache
+C:\Users\felip\OneDrive\Desktop\SocketServer\SocketServer\obj\Debug\SocketServer.csproj.CoreCompileInputs.cache
+C:\Users\felip\OneDrive\Desktop\SocketServer\SocketServer\obj\Debug\SocketServer.exe
+C:\Users\felip\OneDrive\Desktop\SocketServer\SocketServer\obj\Debug\SocketServer.pdb
